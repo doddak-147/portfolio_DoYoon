@@ -8,7 +8,8 @@
 
 | 프로젝트 | 구현 및 기여 | 확인 자료 |
 | --- | --- | --- |
-| Contestly | 세 출처의 공모전 수집·중복 검토, 지원 준비 보드, HTTPS 운영과 백업 복원 검증 | [서비스](https://service-contest-2026-api.duckdns.org/) · [검증 기록](https://github.com/doddak-147/contest-project/blob/main/docs/verification.md) · [저장소](https://github.com/doddak-147/contest-project) |
+| BatchWatch | 수집 장애 감지와 복구 검증, Ubuntu 5분 점검, Contestly 연동과 7일 운영 리포트 | [장애·복구 데모](https://batchwatch-doyoon.dle7908.chatgpt.site/) · [운영 리포트](https://batchwatch-doyoon.dle7908.chatgpt.site/#report) · [저장소](https://github.com/doddak-147/batchwatch) |
+| Contestly | 세 출처의 공모전 수집·중복 검토, 지원 준비 보드, HTTPS 운영, 백업 복원과 BatchWatch 관찰 모드 연동 | [서비스](https://service-contest-2026-api.duckdns.org/) · [검증 기록](https://github.com/doddak-147/contest-project/blob/main/docs/verification.md) · [저장소](https://github.com/doddak-147/contest-project) |
 | HomeFit | 시·군·구 156곳의 가격 순위와 12개월 비교, 서울 생활맞춤 추천과 지하철 통근 필터 | [공개 데모](https://doddak-147.github.io/homefit_contest/) · [저장소](https://github.com/doddak-147/homefit_contest) |
 | 리스크 렌즈 | 차입투자 현금흐름과 충격 시나리오 비교, Flutter Android 실기기 검증 | [공개 시연 영상](https://github.com/doddak-147/service_contest/blob/main/output/video/%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%A0%8C%EC%A6%88_%EA%B3%B5%EA%B0%9C%EC%9A%A9_%EC%8B%9C%EC%97%B0.mp4) · [QA 기록](https://github.com/doddak-147/service_contest/blob/main/docs/QA_REVIEW.md) · [저장소](https://github.com/doddak-147/service_contest) |
 | InnoByte | 팀 필기 앱에서 PDF 기반 LLM 퀴즈 연동, 풀이 및 오답 노트 구현 | [퀴즈 구현 PR](https://github.com/JUCHA-Parking/Innobyte_Front/pull/23) · [화면 개선 PR](https://github.com/JUCHA-Parking/Innobyte_Front/pull/39) · [팀 저장소](https://github.com/JUCHA-Parking/Innobyte_Front) |

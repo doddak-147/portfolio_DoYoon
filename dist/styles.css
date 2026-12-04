@@ -8,6 +8,8 @@
   --accent: #2550e7;
   --accent-hover: #183cba;
   --blue-surface: #edf2ff;
+  --violet-surface: #f2eeff;
+  --violet-ink: #573ca8;
   --green-surface: #edf7f2;
   --green-ink: #22694f;
   --orange-surface: #fff1e8;
@@ -25,6 +27,8 @@ body.dark {
   --accent: #9bb3ff;
   --accent-hover: #c3d1ff;
   --blue-surface: #222e46;
+  --violet-surface: #312847;
+  --violet-ink: #c9baff;
   --green-surface: #203831;
   --green-ink: #9cddbe;
   --orange-surface: #392a23;
@@ -92,6 +96,8 @@ h2 { margin: 0; font-size: clamp(27px, 3vw, 34px); line-height: 1.5; letter-spac
 .project-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: auto; padding-top: 34px; }
 .project-facts strong { display: block; color: var(--accent); font-size: 22px; font-weight: 600; }
 .project-facts span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.project-batchwatch .project-summary { background: var(--violet-surface); }
+.project-batchwatch .project-kicker, .project-batchwatch .title-dot, .project-batchwatch .project-facts strong { color: var(--violet-ink); }
 .project-homefit .project-summary { background: var(--green-surface); }
 .project-homefit .project-kicker, .project-homefit .title-dot, .project-homefit .project-facts strong { color: var(--green-ink); }
 .project-risklens .project-summary { background: var(--orange-surface); }
