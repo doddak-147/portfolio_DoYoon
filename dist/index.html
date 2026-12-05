@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="계명대학교 컴퓨터공학과 이도윤(Lee Do Yoon)의 포트폴리오. LabShelf 장비 예약, BatchWatch 배치 모니터링, Contestly 웹 서비스 운영, HomeFit 공공데이터 분석과 모바일 앱 개발 경험을 소개합니다." />
+  <meta name="description" content="계명대학교 컴퓨터공학과 이도윤(Lee Do Yoon)의 포트폴리오. NetScope 네트워크 장애 진단, LabShelf 장비 예약, BatchWatch 배치 모니터링과 웹·모바일 개발 경험을 소개합니다." />
   <meta name="theme-color" content="#ffffff" />
   <title>이도윤 | 컴퓨터공학 포트폴리오</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232550e7'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='14' fill='white'%3EDY%3C/text%3E%3C/svg%3E" />
@@ -43,6 +43,36 @@
 
     <section class="section wrap" id="work" aria-labelledby="projects-title">
       <div class="section-heading"><div><p class="eyebrow">PROJECTS</p><h2 id="projects-title">프로젝트</h2></div></div>
+
+      <article class="project project-netscope" id="netscope" aria-labelledby="netscope-title">
+        <div class="project-summary">
+          <p class="project-kicker">개인 프로젝트 · 네트워크 진단 및 장애 대응</p>
+          <h3 id="netscope-title">NetScope<span class="title-dot" aria-hidden="true">.</span></h3>
+          <p class="project-subtitle">실제 연결을 점검하고 장애가 발생한 계층을 좁히는 전산 운영 콘솔</p>
+          <div class="project-facts">
+            <div><strong>Windows · Linux</strong><span>Go 에이전트 검증 환경</span></div>
+            <div><strong>32개 대상</strong><span>로컬 검증 · 동시 측정 8개</span></div>
+          </div>
+        </div>
+        <div class="project-detail">
+          <p class="project-description">등록된 장비의 DNS, TCP, HTTP, TLS, ICMP를 순서대로 검사합니다. 측정 결과를 Java 규칙으로 해석해 장애 원인 후보와 판단 근거, 다음 점검 순서를 보여줍니다.</p>
+          <ul class="feature-list">
+            <li>DNS 조회 실패와 TCP 연결 거부·시간 초과, 인증서 신뢰 실패, HTTP 503을 실측 데이터로 구분</li>
+            <li>Spring Boot와 PostgreSQL에서 중복 보고를 제거하고 연속 측정 결과로 장애 발생과 복구를 같은 이력에 기록</li>
+            <li>격리된 Linux 환경에서 방화벽 차단, 지연, 패킷 손실을 재현하고 프런트엔드에서 진단 근거 표시</li>
+          </ul>
+          <figure class="project-video">
+            <video controls preload="metadata" playsinline aria-label="NetScope HTTP 장애 및 복구 실측 시연">
+              <source src="assets/netscope-demo.mp4" type="video/mp4" />
+              <a href="assets/netscope-demo.mp4">시연 영상 열기</a>
+            </video>
+            <figcaption>21초 시연 · 같은 실습 대상에서 HTTP 503을 재현하고 정상 응답 204를 확인합니다.</figcaption>
+          </figure>
+          <div class="project-bottom">
+            <ul class="tech-list" aria-label="사용 기술"><li>Go</li><li>Spring Boot</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li></ul>
+          </div>
+        </div>
+      </article>
 
       <article class="project project-labshelf" id="labshelf" aria-labelledby="labshelf-title">
         <div class="project-summary">

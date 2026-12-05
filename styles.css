@@ -106,6 +106,9 @@ h2 { margin: 0; font-size: clamp(27px, 3vw, 34px); line-height: 1.5; letter-spac
 .project[id] { scroll-margin-top: 96px; }
 .project-detail { min-width: 0; padding: 34px 38px; display: flex; flex-direction: column; }
 .project-description { margin: 0; font-size: 16px; letter-spacing: -.02em; }
+.project-video { margin: 0 0 18px; }
+.project-video video { display: block; width: 100%; max-height: 380px; background: var(--line); border-radius: 10px; }
+.project-video figcaption { margin-top: 7px; color: var(--muted); font-size: 13px; }
 .feature-list { margin: 24px 0; padding-left: 19px; color: var(--muted); font-size: 14px; }
 .feature-list li { padding: 4px 0 4px 3px; }
 .feature-list li::marker { color: var(--subtle); }
