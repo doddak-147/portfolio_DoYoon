@@ -98,8 +98,9 @@ h2 { margin: 0; font-size: clamp(27px, 3vw, 34px); line-height: 1.5; letter-spac
 .project-facts span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
 .project-batchwatch .project-summary { background: var(--violet-surface); }
 .project-batchwatch .project-kicker, .project-batchwatch .title-dot, .project-batchwatch .project-facts strong { color: var(--violet-ink); }
-.project-homefit .project-summary { background: var(--green-surface); }
-.project-homefit .project-kicker, .project-homefit .title-dot, .project-homefit .project-facts strong { color: var(--green-ink); }
+.project-homefit .project-summary, .project-labshelf .project-summary { background: var(--green-surface); }
+.project-homefit .project-kicker, .project-homefit .title-dot, .project-homefit .project-facts strong,
+.project-labshelf .project-kicker, .project-labshelf .title-dot, .project-labshelf .project-facts strong { color: var(--green-ink); }
 .project-risklens .project-summary { background: var(--orange-surface); }
 .project-risklens .project-kicker, .project-risklens .title-dot, .project-risklens .project-facts strong { color: var(--orange-ink); }
 .project[id] { scroll-margin-top: 96px; }
