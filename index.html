@@ -58,8 +58,9 @@
           <p class="project-description">등록된 장비의 DNS, TCP, HTTP, TLS, ICMP를 순서대로 검사합니다. 측정 결과를 Java 규칙으로 해석해 장애 원인 후보와 판단 근거, 다음 점검 순서를 보여줍니다.</p>
           <ul class="feature-list">
             <li>DNS 조회 실패와 TCP 연결 거부·시간 초과, 인증서 신뢰 실패, HTTP 503을 실측 데이터로 구분</li>
-            <li>Spring Boot와 PostgreSQL에서 중복 보고를 제거하고 연속 측정 결과로 장애 발생과 복구를 같은 이력에 기록</li>
-            <li>격리된 Linux 환경에서 방화벽 차단, 지연, 패킷 손실을 재현하고 프런트엔드에서 진단 근거 표시</li>
+            <li>Spring Boot와 PostgreSQL에서 중복 보고를 줄이고 장애가 발생하고 복구된 시점의 실제 보고서를 한 화면에 표시</li>
+            <li>중앙 서버와 통신이 끊기면 최근 승인된 대상을 계속 측정하고, 복구 뒤 보류 결과를 시간순으로 전송</li>
+            <li>격리된 Linux 환경에서 동일 서버로 가는 두 경로를 비교해 한쪽의 HTTP 204와 다른 쪽의 TCP 시간 초과를 확인</li>
           </ul>
           <figure class="project-video">
             <video controls preload="metadata" playsinline aria-label="NetScope HTTP 장애 및 복구 실측 시연">
@@ -68,6 +69,16 @@
             </video>
             <figcaption>21초 시연 · 같은 실습 대상에서 HTTP 503을 재현하고 정상 응답 204를 확인합니다.</figcaption>
           </figure>
+          <details class="project-recording">
+            <summary>에이전트별 관측 비교 시연</summary>
+            <figure class="project-video">
+              <video controls preload="metadata" playsinline aria-label="NetScope 동일 서비스의 두 관측 지점 비교">
+                <source src="assets/netscope-observation-demo.mp4" type="video/mp4" />
+                <a href="assets/netscope-observation-demo.mp4">관측 비교 시연 영상 열기</a>
+              </video>
+              <figcaption>14초 시연 · 같은 웹 서비스에 대한 두 Linux 에이전트의 실제 연결 결과를 비교합니다.</figcaption>
+            </figure>
+          </details>
           <div class="project-bottom">
             <ul class="tech-list" aria-label="사용 기술"><li>Go</li><li>Spring Boot</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li></ul>
           </div>
