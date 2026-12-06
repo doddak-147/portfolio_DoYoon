@@ -8,7 +8,7 @@
 
 | 프로젝트 | 구현 및 기여 | 확인 자료 |
 | --- | --- | --- |
-| NetScope | Go 기반 Windows·Linux 진단, 장애·복구 근거 비교, 오프라인 측정과 여러 관측 지점 비교 | [포트폴리오 소개](https://doddak-147.github.io/portfolio_DoYoon/#netscope) · [장애·복구 영상](https://doddak-147.github.io/portfolio_DoYoon/assets/netscope-demo.mp4) · [관측 비교 영상](https://doddak-147.github.io/portfolio_DoYoon/assets/netscope-observation-demo.mp4) |
+| NetScope | Windows·Linux 진단, 여러 관측 지점의 부분 장애 비교, 영향 범위 확인과 실측 복구 | [포트폴리오 소개](https://doddak-147.github.io/portfolio_DoYoon/#netscope) · [대표 실측 시연](https://doddak-147.github.io/portfolio_DoYoon/assets/netscope-walkthrough.mp4) |
 | LabShelf | 대학 실습 장비 예약·대기열·인수·반납, PostgreSQL 동시 예약 제어, 운영 상태 점검 | [공개 데모](https://service-contest-2026-api.duckdns.org/labshelf/) · [24초 시연 영상](https://service-contest-2026-api.duckdns.org/labshelf/labshelf-waitlist-demo.mp4) · [자동 검증 결과](https://github.com/doddak-147/labshelf/actions/runs/47523634222) · [저장소](https://github.com/doddak-147/labshelf) |
 | BatchWatch | 수집 장애 감지와 복구 검증, Ubuntu 5분 점검, Contestly 연동과 7일 운영 리포트 | [장애·복구 데모](https://batchwatch-doyoon.dle7908.chatgpt.site/) · [운영 리포트](https://batchwatch-doyoon.dle7908.chatgpt.site/#report) · [저장소](https://github.com/doddak-147/batchwatch) |
 | Contestly | 세 출처의 공모전 수집·중복 검토, 지원 준비 보드, HTTPS 운영, 백업 복원과 BatchWatch 관찰 모드 연동 | [서비스](https://service-contest-2026-api.duckdns.org/) · [검증 기록](https://github.com/doddak-147/contest-project/blob/main/docs/verification.md) · [저장소](https://github.com/doddak-147/contest-project) |

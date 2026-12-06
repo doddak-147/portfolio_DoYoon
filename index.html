@@ -61,18 +61,30 @@
             <li>Spring Boot와 PostgreSQL에서 중복 보고를 줄이고 장애가 발생하고 복구된 시점의 실제 보고서를 한 화면에 표시</li>
             <li>중앙 서버와 통신이 끊기면 최근 승인된 대상을 계속 측정하고, 복구 뒤 보류 결과를 시간순으로 전송</li>
             <li>격리된 Linux 환경에서 동일 서버로 가는 두 경로를 비교해 한쪽의 HTTP 204와 다른 쪽의 TCP 시간 초과를 확인</li>
+            <li>부분 장애의 영향 범위와 운영자 확인 시각을 기록하고, 연속 접속 성공으로 복구를 검증</li>
           </ul>
           <figure class="project-video">
-            <video controls preload="metadata" playsinline aria-label="NetScope HTTP 장애 및 복구 실측 시연">
-              <source src="assets/netscope-demo.mp4" type="video/mp4" />
-              <a href="assets/netscope-demo.mp4">시연 영상 열기</a>
+            <video controls preload="metadata" playsinline aria-label="NetScope 부분 장애 대응 대표 시연">
+              <source src="assets/netscope-walkthrough.mp4" type="video/mp4" />
+              <track kind="captions" src="assets/netscope-walkthrough.vtt" srclang="ko" label="한국어" default />
+              <a href="assets/netscope-walkthrough.mp4">대표 시연 영상 열기</a>
             </video>
-            <figcaption>21초 시연 · 같은 실습 대상에서 HTTP 503을 재현하고 정상 응답 204를 확인합니다.</figcaption>
+            <figcaption>50초 Linux 실측 · 부분 장애 감지 → 영향 범위 확인 → 운영자 확인 → HTTP 복구</figcaption>
           </figure>
+          <details class="project-recording">
+            <summary>HTTP 503 장애와 복구 시연</summary>
+            <figure class="project-video">
+              <video controls preload="none" playsinline aria-label="NetScope HTTP 503과 복구 실측 시연">
+                <source src="assets/netscope-demo.mp4" type="video/mp4" />
+                <a href="assets/netscope-demo.mp4">HTTP 장애 시연 영상 열기</a>
+              </video>
+              <figcaption>21초 시연 · 같은 실습 대상에서 HTTP 503을 재현하고 정상 응답 204를 확인합니다.</figcaption>
+            </figure>
+          </details>
           <details class="project-recording">
             <summary>에이전트별 관측 비교 시연</summary>
             <figure class="project-video">
-              <video controls preload="metadata" playsinline aria-label="NetScope 동일 서비스의 두 관측 지점 비교">
+              <video controls preload="none" playsinline aria-label="NetScope 동일 서비스의 두 관측 지점 비교">
                 <source src="assets/netscope-observation-demo.mp4" type="video/mp4" />
                 <a href="assets/netscope-observation-demo.mp4">관측 비교 시연 영상 열기</a>
               </video>
